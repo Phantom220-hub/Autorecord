@@ -1,4 +1,4 @@
-name: Build AutoRecord APK
+name: Build AutoRecord APK # rebuild 2026-11-29
 
 on:
   push:
